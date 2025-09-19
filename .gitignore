@@ -1,0 +1,22 @@
+# Конфиденциальные данные
+.env
+
+# Логи и результаты тестов
+server_logs.txt
+benchmark_results.csv
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyi
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Виртуальное окружение
+venv/
+env/
